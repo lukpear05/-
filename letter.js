@@ -1,10 +1,3 @@
-var bgm = document.getElementById("bgm");
-
-document.body.addEventListener("click", function () {
-  bgm.play();
-}, { once: true });
-
-
 var canvas;
 var stage;
 var container;
@@ -52,18 +45,14 @@ function init() {
   messageIndex++;
 
   if (messageIndex < messages.length) {
-    text.text = messages[messageIndex];
-  } else {
-    clearInterval(intervalId);
+  text.text = messages[messageIndex];
+} else {
+  clearInterval(intervalId);
 
     // 🎯 พอประโยคสุดท้ายจบ
     setTimeout(function () {
-      bgm.pause();
-      bgm.currentTime = 0;
-
-      // 🔁 กลับหน้าแรก
       window.location.href = "gift.html";
-    }, 3000); // หน่วง 3 วิ ให้ซึม
+    }, 3000);
   }
 }, 10000);
 
