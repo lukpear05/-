@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>ME & YOU</title>
+    <link rel="stylesheet" href="styles.css" >
+    <link href="https://fonts.googleapis.com/css2?family=Mali:wght@300;400;500&display=swap" rel="stylesheet">
+
+</head>
+<body>
+    <div class="heart-rain"></div>
+    <div class="container">
+        <img src="cat.png" alt="รูปแมว">
+        
+        <div class="contents">
+            <form>
+                <input type="text" id="display" placeholder="Enter Your Password" readonly>
+                <!-- <button type="button" onclick="backspace()">ลบ</button><br> -->
+                <p id="msg"></p>
+                <span><b>คำใบ:</b>วันที่เราคบกันครั้งแรก มี 4 ตัวน้าา </span>
+                
+            </form>
+            <div class="keypad">
+                <button onclick="add('1')">1</button>
+                <button onclick="add('2')">2</button>
+                <button onclick="add('3')">3</button><br>
+            
+                <button onclick="add('4')">4</button>
+                <button onclick="add('5')">5</button>
+                <button onclick="add('6')">6</button><br>
+            
+                <button onclick="add('7')">7</button>
+                <button onclick="add('8')">8</button>
+                <button onclick="add('9')">9</button><br>
+            
+                <button onclick="add('*')">*</button>        
+                <button onclick="add('0')">0</button>
+                <button onclick="add('#')">#</button>
+                
+            </div>
+        </div>
+        
+    </div>
+    <script src="script.js"></script>
+    <script src="heart-rain.js"></script>
+</body>
+</html>

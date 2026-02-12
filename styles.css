@@ -1,0 +1,99 @@
+*{
+   font-family: 'Mali', cursive;
+}
+.container{
+  max-width: 1000px;
+  margin: 20px auto;
+  padding: 40px;
+  padding-left: 100px;
+
+  display: flex;
+  gap: 60px;
+  align-items: center;
+
+  border: 5px solid #db4265;
+  border-radius: 25px;
+  background: #fff;
+}
+
+img {
+  width: 420px;
+  height: 420px;
+  object-fit: cover;
+  border-radius: 25px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+
+body{
+    background-color: #FFBACC;
+    margin: 0;
+    height: 100vh;
+    background: linear-gradient( #FFBACC,#fff0f5);
+    overflow: hidden; /* ซ่อนหัวใจที่หลุดจอ */
+}
+
+.heart{
+    position: absolute;
+    top: -50px;
+    font-size: 24px;
+    animation: fall linear forwards;
+} 
+
+@keyframes fall{
+    to{
+        transform: translateY(110vh) rotate(360deg);
+        opacity: 0;
+    }
+}
+
+.contents{
+    text-align:right;
+    padding-top: 30px;
+    padding-right: 100px;
+    padding-bottom: 120px;
+    
+}
+
+#msg{
+    padding-left: 30px;
+    padding-right: 35px;
+    
+}
+
+.keypad button {
+  width: 70px;
+  height: 45px;
+  margin: 5px;
+  background-color: #db4265;
+  color: #fff;
+  font-size: 16px;
+  font-weight: 500;
+  border: none;
+  border-radius: 999px ;
+   
+}
+
+.keypad button:hover{
+  transform: scale(0.9);
+}
+
+#display {
+    width: 220px;
+    height: 45px;
+    background-color:#db4265;
+    margin: 3px;
+    font-size: 16px;
+    font-weight: 500;
+    border: none;
+    border-radius: 999px ;
+    
+    text-align: center;
+    color: #fff;
+}
+
+#display::placeholder {
+  color: #fff;
+}
+
+
+  
